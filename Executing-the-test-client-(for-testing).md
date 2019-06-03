@@ -4,8 +4,8 @@ The *debian* user has the client code checked out.
 
 ```sh
 workon perffarm
-cd pgperffarm/client
+cd ~/pgperffarm/client
 # rename ~/perf-output if you want to save results or delete it not needed
-# test will not overwrite previous results
+# as test will not overwrite previous results
 ./perffarm-client.py
 ```
