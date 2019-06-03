@@ -9,3 +9,5 @@ cd ~/pgperffarm/client
 # as test will not overwrite previous results
 ./perffarm-client.py
 ```
+
+Settings files: /home/debian/pgperffarm/client/settings_local.py
